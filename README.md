@@ -4,10 +4,10 @@ Windows 桌面短剧、小说阅读与朗读程序。本仓库用于发布程序
 
 ## 下载
 
-- [下载 v0.8.14（Windows x64）](https://github.com/doppe7gangar/duanju/releases/download/v0.8.14/GuojuDesktop-0.8.14-win-x64.exe) · [更新说明](https://github.com/doppe7gangar/duanju/releases/tag/v0.8.14)
-- [国内直连下载 v0.8.12（Windows x64）](https://together.qqkid.link/updates/guoju/files/GuojuDesktop-0.8.12-win-x64.exe) · [更新说明](release/0.8.12.md)
+- [国内直连下载 v0.8.14（Windows x64）](https://together.qqkid.link/updates/guoju/files/GuojuDesktop-0.8.14-win-x64.exe)
+- [GitHub 下载 v0.8.14（Windows x64）](https://github.com/doppe7gangar/duanju/releases/download/v0.8.14/GuojuDesktop-0.8.14-win-x64.exe) · [更新说明](https://github.com/doppe7gangar/duanju/releases/tag/v0.8.14)
 
-关闭旧版后运行下载的 `GuojuDesktop-0.8.14-win-x64.exe`。已安装直连更新版的用户也可在 App 内检查更新。
+两个下载地址提供同一个文件。关闭旧版后运行 `GuojuDesktop-0.8.14-win-x64.exe`。如果双击后没有窗口，请按下方步骤解压运行。
 
 v0.8.14 适配新版分集编号，并更新了首次准备播放组件所用的官方 APK 下载地址。首次播放时，准备组件通常需要约一分钟，实际耗时取决于网络。
 
